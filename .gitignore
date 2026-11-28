@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+data_raw/
+data_processed/
+results/*
+!results/model_comparison.csv
+!results/product_stage1_summary.csv
+!results/product_stage2_summary.csv
+figures/*
+!figures/warm_simple.png
