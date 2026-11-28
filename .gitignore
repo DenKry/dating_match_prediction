@@ -8,3 +8,4 @@ results/*
 !results/product_stage2_summary.csv
 figures/*
 !figures/warm_simple.png
+!figures/models_simple.png

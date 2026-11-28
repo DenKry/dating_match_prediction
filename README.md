@@ -12,6 +12,8 @@ We used the [MixMoSa](https://github.com/dankras/mixmosa-anonymized-data) data: 
 - **Looks carry almost all the signal.** Two photo ratings work about as well as all 84 features.
 - **Behaviour is predictable.** Once we see a few likes and dislikes, we know how picky everyone is and who is popular.
 
+![Model comparison](figures/models_simple.png)
+
 So we built **YESCA**, a two-stage recommender:
 
 | Stage | Knows | Match rate of the top-10% suggestions |
